@@ -1,1 +1,1 @@
-Brainforge is a Web Application NeuroImaging Analysis Tool developed by TReNDS.
+Brainforge is a Web Application NeuroImaging Analysis Platform developed by TReNDS.
