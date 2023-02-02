@@ -1,6 +1,6 @@
 
 
-<img width="100" alt="Screen Shot 2023-02-02 at 4 24 04 PM" src="https://user-images.githubusercontent.com/48534147/216452826-e5d4db29-d808-4955-b42c-707d17ea992e.png">
+<img width="85" alt="Screen Shot 2023-02-02 at 4 24 04 PM" src="https://user-images.githubusercontent.com/48534147/216452826-e5d4db29-d808-4955-b42c-707d17ea992e.png">
 
 
 
