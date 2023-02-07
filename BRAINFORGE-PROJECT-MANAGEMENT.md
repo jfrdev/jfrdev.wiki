@@ -6,7 +6,7 @@
 
 
 ***
-[SLURM CONFIGURATION](https://github.com/jfrdev/jfrdev/wiki/SLURM-CONFIGURATION)<br>
+[BF PRODUCTION SLURM CONFIGURATION](https://github.com/jfrdev/jfrdev/wiki/SLURM-CONFIGURATION)<br>
 
 BRAINFORGE IMPORTANT LINKS <br>
 <br>
