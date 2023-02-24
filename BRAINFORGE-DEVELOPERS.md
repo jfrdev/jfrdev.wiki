@@ -3,7 +3,7 @@
 
 ***
 
-[BR SERVERS](https://github.com/jfrdev/jfrdev/wiki/BRAINFORGE-SERVERS)<br>
+[BF SERVERS](https://github.com/jfrdev/jfrdev/wiki/BRAINFORGE-SERVERS)<br>
 BF GUI DEVELOPMENT <br>
 BF CONTAINER DEVELOPMENT <br>
 BF BIDS  <br>
