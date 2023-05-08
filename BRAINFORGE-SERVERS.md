@@ -7,4 +7,4 @@
 
 1.  [Brainforge Production](https://brainforge.rs.gsu.edu/login) - Live Server with live Data.  No test jobs, or testing user functionality.  That should be done on BF Staging.
 2.  [Brainforge Staging](https://brainforge-staging.rs.gsu.edu/login) Test Production Fixes
-3.  Brainforge Dev  
+3.  Brainforge Dev  [Brainforge Dev](https://brainforge-dev.rs.gsu.edu/login) 
