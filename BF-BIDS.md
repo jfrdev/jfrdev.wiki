@@ -1,5 +1,6 @@
 [DEVELOPMEMT SPEC ONBOARDING](https://github.com/trendscenter/coinstac/blob/master/algorithm-development/algorithm-onboarding.md)
-[COINS INPUT SPEC](https://github.com/trendscenter/Coinstac_VBM_computation/blob/master/test/inputspec_vbm_regression_all_options.json)[BF SPEC]
+
+[COINS INPUT SPEC](https://github.com/trendscenter/Coinstac_VBM_computation/blob/master/test/inputspec_vbm_regression_all_options.json)
 
 [BIIDS_FIELDS_SPREADSHEET_JEREMY](https://docs.google.com/spreadsheets/d/1CJLmQmQePdcqDhkBy-ndGhUNqb941tpI/edit#gid=1253289746)
 
