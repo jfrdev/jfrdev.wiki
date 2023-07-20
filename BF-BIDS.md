@@ -8,4 +8,4 @@
 
 [EDITABLE DOCKER Template SPEC](https://docs.google.com/document/d/1OkLrYxwmWTucAFCWvw5_t2JWYFn-25Z22C1wT_hozf4/edit#heading=h.lyomjo3peudu)
 
-[BIDS Starter kid](https://bids-standard.github.io/bids-starter-kit/)
+[BIDS Starter kit](https://bids-standard.github.io/bids-starter-kit/)
