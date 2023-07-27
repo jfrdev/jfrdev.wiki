@@ -13,3 +13,5 @@
 [CLI_DANIEL](https://app.slack.com/client/TDZ4WU3C5/CJ338J6Q1)
 
 [INGESTER](https://github.com/trendscenter/brainforge/blob/7cb662a14538a8eb05a4ee6ee628172ceb12ecce/data/controllers/BidsIngestRunner.py)
+
+[BF DATA FLOW](https://mygsu-my.sharepoint.com/:u:/r/personal/jfries1_gsu_edu/_layouts/15/Doc.aspx?sourcedoc=%7B2ef145c8-b023-4349-b09f-b515eeb9ca85%7D&action=edit&or=PrevEdit)
