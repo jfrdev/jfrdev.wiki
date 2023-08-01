@@ -4,7 +4,5 @@
 ***
 
 [BF SERVERS](https://github.com/jfrdev/jfrdev/wiki/BRAINFORGE-SERVERS)<br>
-[BF Docker Template TrendsSetter BRAD](https://github.com/trendscenter/TrendsSetter)
-BF GUI DEVELOPMENT <br>
-BF CONTAINER DEVELOPMENT <br>
+[BF Docker Template TrendsSetter BRAD](https://github.com/trendscenter/TrendsSetter)<br>
 [BF BIDS](https://github.com/jfrdev/jfrdev/wiki/BF-BIDS)  <br>
