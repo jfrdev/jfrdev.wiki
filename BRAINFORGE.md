@@ -5,9 +5,9 @@
 
 [BRAINFORGE MOST USED LINKS](https://github.com/jfrdev/jfrdev/wiki/BRAINFORGE-PROJECT-MANAGEMENT)
 
-[BF MANUALS](https://github.com/jfrdev/jfrdev/wiki/USER-MANUAL)
+[BF MANUALS](https://github.com/jfrdev/jfrdev/wiki/USER-MANUAL)<br>
 
-
+[BF DEVELOPMENT](https://github.com/jfrdev/jfrdev/wiki/BRAINFORGE-DEVELOPMENT)
 
 
 
