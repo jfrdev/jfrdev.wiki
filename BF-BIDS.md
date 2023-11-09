@@ -2,7 +2,7 @@
 
 [COINS INPUT SPEC_DANIEL](https://github.com/trendscenter/Coinstac_VBM_computation/blob/master/test/inputspec_vbm_regression_all_options.json)
 
-[BIIDS_FIELDS_SPREADSHEET_JEREMY](https://docs.google.com/spreadsheets/d/1CJLmQmQePdcqDhkBy-ndGhUNqb941tpI/edit#gid=1253289746)
+[BIDS_FIELDS_SPREADSHEET_JEREMY](https://docs.google.com/spreadsheets/d/1CJLmQmQePdcqDhkBy-ndGhUNqb941tpI/edit#gid=1253289746)
 
 [TrendsSetter Docker Template_BRAD](https://github.com/trendscenter/TrendsSetter)
 
